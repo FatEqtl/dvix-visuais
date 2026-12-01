@@ -1,0 +1,11 @@
+{
+  "dvix": "visuais",
+  "versao": 202612011456,
+  "data": "01/12/2026",
+  "arquivo": "visuais.zip",
+  "visuais": [
+    "clean/v01-executivo-claro",
+    "dark/v02-noturno-premium"
+  ],
+  "tamanho": 7022
+}
