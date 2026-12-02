@@ -1,11 +1,14 @@
 {
   "dvix": "visuais",
-  "versao": 202612011456,
-  "data": "01/12/2026",
+  "pacote": "gratis",
+  "versao": 202612020948,
+  "data": "02/12/2026",
   "arquivo": "visuais.zip",
   "visuais": [
-    "clean/v01-executivo-claro",
-    "dark/v02-noturno-premium"
+    "clean/v01-executivo-claro"
   ],
-  "tamanho": 7022
+  "nomes": [
+    "Executivo Claro"
+  ],
+  "tamanho": 3734
 }

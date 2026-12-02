@@ -1,7 +1,7 @@
 {
   "dvix": "versao",
-  "versao": "1.0",
-  "data": "01/12/2026",
-  "novidades": "",
+  "versao": "1.1",
+  "data": "02/12/2026",
+  "novidades": "Importar projeto completo: escolha a pasta do projeto ou o .zip e ele volta como estava (etapa, aprovações, fundos, amostra e arquivos). Na Entrega, novo botão Baixar projeto completo (.zip).",
   "link": ""
 }
